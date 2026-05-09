@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- nav  -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./index.html">Rieme</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./service.html">Service</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- nav  -->
+    <!-- page title  -->
+    <h2 class="text-center my-5 bg-success py-3">Contact Page</h2>
+    <!-- page title  -->
+    <!-- About  -->
+    <section>
+        <div class="container">
+            <!-- =======  -->
+            <h3 class="text-center my-5">Contact Information</h3>
+            <!-- =======  -->
+            <div class="row">
+                <div class="col-lg-6">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29211.515363420105!2d90.38249599126387!3d23.76736182043133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b7a55cd36f%3A0xfcc5b021faff43ea!2z4KaV4KeN4Kaw4Ka_4Kef4KeH4Kaf4Ka_4KatIOCmhuCmh-Cmn-CmvyDgpofgpqjgprjgp43gpp_gpr_gpp_gpr_gpongpp8!5e0!3m2!1sbn!2sbd!4v1778310268786!5m2!1sbn!2sbd"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="col-lg-6">
+                    <table class="table">
+
+                        <tbody>
+                            <tr>
+                                <td>Name</td>
+                                <td>Rieme Hasan</td>
+                            </tr>
+                            <tr>
+                                <td>Email</td>
+                                <td>riemehasan06@gmail.com</td>
+                            </tr>
+                            <tr>
+                                <td>Phone</td>
+                                <td>+684353012378</td>
+
+                            </tr>
+                            <tr>
+                                <td>Address</td>
+                                <td>Dhanmondi, Dhaka</td>
+
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About  -->
+
+    <!-- form  -->
+    <section>
+        <div class="container">
+            <h3 class="text-center my-5">Contact Us</h2>
+                <form name="myForm" onsubmit="return validateForm()" method="post">
+                    <label>Name:</label>
+                    <input type="text" id="name" name="name">
+
+                    <label>Email:</label>
+                    <input type="text" id="email" name="email">
+
+                    <label>Phone (10 digits):</label>
+                    <input type="text" id="phone" name="phone">
+                    <label>Address:</label>
+                    <input type="text" id="address" name="address">
+                    <label>Message:</label>
+                    <input type="text" id="message" name="message">
+
+                    <input type="submit" value="Submit">
+                </form>
+
+
+        </div>
+    </section>
+    <!-- form  -->
+
+    <!-- footer  -->
+    <div class="container">
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+            <p class="col-md-4 mb-0 text-body-secondary">© Rieme Hasan 2026</p> <a href="/"
+                class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+                aria-label="Bootstrap"> <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                    <use xlink:href="#bootstrap"></use>
+                </svg> </a>
+            <ul class="nav col-md-4 justify-content-end">
+                <li class="nav-item"><a href="./index.html" class="nav-link px-2">Home</a></li>
+                <li class="nav-item"><a href="./about.html" class="nav-link px-2">About</a></li>
+                <li class="nav-item"><a href="./portfolio.html" class="nav-link px-2">Portfolio</a></li>
+                <li class="nav-item"><a href="./service.html" class="nav-link px-2">Service</a></li>
+                <li class="nav-item"><a href="./contact.html" class="nav-link px-2">Contact</a></li>
+            </ul>
+            <p id="time"></p>
+        </footer>
+    </div>
+    <!-- footer  -->
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
